@@ -11,8 +11,8 @@ local PANEL = {};
 PANEL.ClassName = "luapad"
 PANEL.Base = "Panel"
 
-surface.CreateFont("pace_lua_editor", {font = "roboto mono", size = 16, weight = 400 } );
-surface.CreateFont("pace_lua_editor_bold", {font = "roboto mono", size = 16, weight = 800});
+surface.CreateFont("pace_lua_editor", {font = system.IsLinux() and "DejaVu Sans" or "Tahoma", size = 16, weight = 400 } );
+surface.CreateFont("pace_lua_editor_bold", {font = system.IsLinux() and "DejaVu Sans" or "Tahoma", size = 16, weight = 800});
 
 function PANEL:Init()
 	self:SetCursor("beam");
